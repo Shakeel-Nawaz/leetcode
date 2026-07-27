@@ -62,5 +62,10 @@ class Solution(object):
         return min1 * min2
 
 
+        #---------------------- or ------------------------#
+        # ANOTHER WAY
+        # sorted_nums = sorted(nums)
+        # return max(sorted_nums[-1]*sorted_nums[-2]*sorted_nums[-3],sorted_nums[0]*sorted_nums[1]*sorted_nums[-1])
+        
 # ob = Solution()
 # print(ob.maximumProduct([-9,2,3,-2,5]))
